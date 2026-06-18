@@ -48,7 +48,6 @@ function setBgtobody(){
 setBgtobody()
 
 function chaneingImg(){
-console.log("Before:", activeSlide);
 
     if(activeSlide > allslider.length-1){
         activeSlide=0;
